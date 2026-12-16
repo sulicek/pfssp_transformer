@@ -1,0 +1,7 @@
+# pip install -e . puts src/ on the import path, so the scripts run from the repository root
+[project]
+name = "pfssp_transformer"
+version = "1.0"
+
+[tool.setuptools]
+package-dir = { "" = "src" }

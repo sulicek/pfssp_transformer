@@ -1,0 +1,44 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Mean inference time (s) per instance on the VRF instances. 64 candidate solutions on the GPU.}
+\label{tab:times_vrf}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr}
+\toprule
+\textbf{VRF} & \multicolumn{8}{c}{\textbf{$m=20$}} \\
+\cmidrule(lr){2-9}
+$n$ & \textbf{100} & \textbf{200} & \textbf{300} & \textbf{400} & \textbf{500} & \textbf{600} & \textbf{700} & \textbf{800} \\
+\midrule
+${\rm PFSNET}_{\rm gen, \rm BN}$ & 0.33 & 0.63 & 0.95 & 1.28 & 1.59 & 1.92 & 2.23 & 2.58 \\
+${\rm PFSNET}_{\rm gen, \rm AT}$ & 0.33 & 0.63 & 0.95 & 1.27 & 1.59 & 1.92 & 2.21 & 2.57 \\
+${\rm PFSNET}_{\rm gen, \rm LN}$ & 0.32 & 0.61 & 0.92 & 1.24 & 1.55 & 1.87 & 2.14 & 2.51 \\
+${\rm PFSNET}_{m=20, \rm BN}$ & 0.30 & 0.58 & 0.87 & 1.16 & 1.46 & 1.76 & 2.01 & 2.35 \\
+${\rm PFSNET}_{m=20, \rm AT}$ & 0.30 & 0.58 & 0.87 & 1.16 & 1.45 & 1.76 & 2.00 & 2.35 \\
+${\rm PFSNET}_{m=20, \rm LN}$ & 0.30 & 0.57 & 0.87 & 1.16 & 1.45 & 1.75 & 2.00 & 2.36 \\
+\bottomrule
+\end{tabular*}
+\par\vspace{1em}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr}
+\toprule
+\textbf{VRF} & \multicolumn{8}{c}{\textbf{$m=40$}} \\
+\cmidrule(lr){2-9}
+$n$ & \textbf{100} & \textbf{200} & \textbf{300} & \textbf{400} & \textbf{500} & \textbf{600} & \textbf{700} & \textbf{800} \\
+\midrule
+${\rm PFSNET}_{\rm gen, \rm BN}$ & 0.34 & 0.68 & 1.01 & 1.36 & 1.71 & 1.78 & 2.40 & 2.76 \\
+${\rm PFSNET}_{\rm gen, \rm AT}$ & 0.34 & 0.68 & 1.01 & 1.37 & 1.72 & 1.79 & 2.41 & 2.77 \\
+${\rm PFSNET}_{\rm gen, \rm LN}$ & 0.33 & 0.65 & 0.98 & 1.31 & 1.64 & 1.74 & 2.31 & 2.65 \\
+\bottomrule
+\end{tabular*}
+\par\vspace{1em}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr}
+\toprule
+\textbf{VRF} & \multicolumn{8}{c}{\textbf{$m=60$}} \\
+\cmidrule(lr){2-9}
+$n$ & \textbf{100} & \textbf{200} & \textbf{300} & \textbf{400} & \textbf{500} & \textbf{600} & \textbf{700} & \textbf{800} \\
+\midrule
+${\rm PFSNET}_{\rm gen, \rm BN}$ & 0.37 & 0.72 & 1.11 & 1.47 & 1.83 & 1.81 & 2.54 & 2.97 \\
+${\rm PFSNET}_{\rm gen, \rm AT}$ & 0.37 & 0.72 & 1.11 & 1.48 & 1.84 & 1.83 & 2.56 & 2.98 \\
+${\rm PFSNET}_{\rm gen, \rm LN}$ & 0.35 & 0.68 & 1.04 & 1.39 & 1.76 & 1.70 & 2.43 & 2.83 \\
+\bottomrule
+\end{tabular*}
+\end{table}

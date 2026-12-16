@@ -1,0 +1,39 @@
+\begin{table}[H]
+\centering
+\caption{Mean gap (\%) to NEH on the Taillard instances. Best in bold; $\pm$: standard deviation over the 64 candidates.}
+\label{tab:neh_gap_tl}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr}
+\toprule
+\textbf{Taillard} & \multicolumn{3}{c}{\textbf{$m=5$}} & \multicolumn{4}{c}{\textbf{$m=10$}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-8}
+$n$ & \textbf{20} & \textbf{50} & \textbf{100} & \textbf{20} & \textbf{50} & \textbf{100} & \textbf{200} \\
+\midrule
+Results from \cite{novy_good_2024_gnn} & -- & 12.80 & 12.30 & -- & -- & -- & -- \\
+Results from \cite{fs_transformer} & 4.63 & 2.37 & 1.79 & -- & -- & -- & -- \\
+\midrule
+${\rm PFSNET}_{\rm gen, \rm BN}$ & \makecell[r]{9.59\\[-2pt] {\scriptsize $\pm$ 5.66}} & \makecell[r]{9.01\\[-2pt] {\scriptsize $\pm$ 3.96}} & \makecell[r]{7.05\\[-2pt] {\scriptsize $\pm$ 2.83}} & \makecell[r]{11.93\\[-2pt] {\scriptsize $\pm$ 4.88}} & \makecell[r]{12.82\\[-2pt] {\scriptsize $\pm$ 3.64}} & \makecell[r]{11.54\\[-2pt] {\scriptsize $\pm$ 2.64}} & \makecell[r]{9.69\\[-2pt] {\scriptsize $\pm$ 1.92}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm AT}$ & \makecell[r]{7.30\\[-2pt] {\scriptsize $\pm$ 2.81}} & \makecell[r]{8.21\\[-2pt] {\scriptsize $\pm$ 1.76}} & \makecell[r]{7.04\\[-2pt] {\scriptsize $\pm$ 1.34}} & \makecell[r]{2.28\\[-2pt] {\scriptsize $\pm$ 2.12}} & \makecell[r]{4.05\\[-2pt] {\scriptsize $\pm$ 1.67}} & \makecell[r]{4.69\\[-2pt] {\scriptsize $\pm$ 1.35}} & \makecell[r]{4.65\\[-2pt] {\scriptsize $\pm$ 1.08}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm LN}$ & \makecell[r]{2.40\\[-2pt] {\scriptsize $\pm$ 2.62}} & \makecell[r]{1.99\\[-2pt] {\scriptsize $\pm$ 1.82}} & \makecell[r]{1.44\\[-2pt] {\scriptsize $\pm$ 1.12}} & \makecell[r]{4.54\\[-2pt] {\scriptsize $\pm$ 2.42}} & \makecell[r]{6.24\\[-2pt] {\scriptsize $\pm$ 2.07}} & \makecell[r]{7.88\\[-2pt] {\scriptsize $\pm$ 1.51}} & \makecell[r]{6.91\\[-2pt] {\scriptsize $\pm$ 1.16}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm BN}$ & \makecell[r]{\textbf{1.59}\\[-2pt] {\scriptsize $\pm$ 2.54}} & \makecell[r]{1.77\\[-2pt] {\scriptsize $\pm$ 1.20}} & \makecell[r]{\textbf{0.83}\\[-2pt] {\scriptsize $\pm$ 0.70}} & \makecell[r]{3.30\\[-2pt] {\scriptsize $\pm$ 2.98}} & \makecell[r]{\textbf{2.02}\\[-2pt] {\scriptsize $\pm$ 1.65}} & \makecell[r]{\textbf{2.51}\\[-2pt] {\scriptsize $\pm$ 1.13}} & \makecell[r]{\textbf{1.23}\\[-2pt] {\scriptsize $\pm$ 0.68}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm AT}$ & \makecell[r]{4.06\\[-2pt] {\scriptsize $\pm$ 1.98}} & \makecell[r]{4.16\\[-2pt] {\scriptsize $\pm$ 1.20}} & \makecell[r]{3.16\\[-2pt] {\scriptsize $\pm$ 0.91}} & \makecell[r]{\textbf{2.27}\\[-2pt] {\scriptsize $\pm$ 1.74}} & \makecell[r]{2.65\\[-2pt] {\scriptsize $\pm$ 1.27}} & \makecell[r]{3.51\\[-2pt] {\scriptsize $\pm$ 0.92}} & \makecell[r]{2.90\\[-2pt] {\scriptsize $\pm$ 0.68}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm LN}$ & \makecell[r]{2.87\\[-2pt] {\scriptsize $\pm$ 3.75}} & \makecell[r]{\textbf{1.76}\\[-2pt] {\scriptsize $\pm$ 2.10}} & \makecell[r]{1.26\\[-2pt] {\scriptsize $\pm$ 1.60}} & \makecell[r]{4.66\\[-2pt] {\scriptsize $\pm$ 3.71}} & \makecell[r]{5.81\\[-2pt] {\scriptsize $\pm$ 2.57}} & \makecell[r]{5.00\\[-2pt] {\scriptsize $\pm$ 1.84}} & \makecell[r]{4.88\\[-2pt] {\scriptsize $\pm$ 1.43}} \\[2pt]
+\bottomrule
+\end{tabular*}
+\par\vspace{1em}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrr}
+\toprule
+\textbf{Taillard} & \multicolumn{5}{c}{\textbf{$m=20$}} \\
+\cmidrule(lr){2-6}
+$n$ & \textbf{20} & \textbf{50} & \textbf{100} & \textbf{200} & \textbf{500} \\
+\midrule
+Results from \cite{novy_good_2024_gnn} & -- & -- & 12.50 & 10.70 & 9.40 \\
+\midrule
+${\rm PFSNET}_{\rm gen, \rm BN}$ & \makecell[r]{0.99\\[-2pt] {\scriptsize $\pm$ 1.90}} & \makecell[r]{0.35\\[-2pt] {\scriptsize $\pm$ 1.23}} & \makecell[r]{2.02\\[-2pt] {\scriptsize $\pm$ 1.07}} & \makecell[r]{3.19\\[-2pt] {\scriptsize $\pm$ 0.95}} & \makecell[r]{3.07\\[-2pt] {\scriptsize $\pm$ 0.66}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm AT}$ & \makecell[r]{1.68\\[-2pt] {\scriptsize $\pm$ 1.60}} & \makecell[r]{0.59\\[-2pt] {\scriptsize $\pm$ 1.18}} & \makecell[r]{2.54\\[-2pt] {\scriptsize $\pm$ 1.10}} & \makecell[r]{2.94\\[-2pt] {\scriptsize $\pm$ 0.93}} & \makecell[r]{3.58\\[-2pt] {\scriptsize $\pm$ 0.72}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm LN}$ & \makecell[r]{1.85\\[-2pt] {\scriptsize $\pm$ 1.56}} & \makecell[r]{0.31\\[-2pt] {\scriptsize $\pm$ 1.29}} & \makecell[r]{2.54\\[-2pt] {\scriptsize $\pm$ 1.12}} & \makecell[r]{3.02\\[-2pt] {\scriptsize $\pm$ 0.95}} & \makecell[r]{2.73\\[-2pt] {\scriptsize $\pm$ 0.61}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm BN}$ & \makecell[r]{\textbf{0.02}\\[-2pt] {\scriptsize $\pm$ 2.08}} & \makecell[r]{\textbf{-2.95}\\[-2pt] {\scriptsize $\pm$ 0.99}} & \makecell[r]{-0.29\\[-2pt] {\scriptsize $\pm$ 0.89}} & \makecell[r]{0.69\\[-2pt] {\scriptsize $\pm$ 0.66}} & \makecell[r]{1.88\\[-2pt] {\scriptsize $\pm$ 0.45}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm AT}$ & \makecell[r]{0.39\\[-2pt] {\scriptsize $\pm$ 1.72}} & \makecell[r]{-1.99\\[-2pt] {\scriptsize $\pm$ 1.02}} & \makecell[r]{0.21\\[-2pt] {\scriptsize $\pm$ 0.84}} & \makecell[r]{\textbf{0.53}\\[-2pt] {\scriptsize $\pm$ 0.66}} & \makecell[r]{\textbf{1.85}\\[-2pt] {\scriptsize $\pm$ 0.45}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm LN}$ & \makecell[r]{0.24\\[-2pt] {\scriptsize $\pm$ 1.69}} & \makecell[r]{-2.28\\[-2pt] {\scriptsize $\pm$ 1.04}} & \makecell[r]{\textbf{-0.66}\\[-2pt] {\scriptsize $\pm$ 1.00}} & \makecell[r]{0.61\\[-2pt] {\scriptsize $\pm$ 0.77}} & \makecell[r]{2.72\\[-2pt] {\scriptsize $\pm$ 0.54}} \\[2pt]
+\bottomrule
+\end{tabular*}
+\end{table}

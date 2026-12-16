@@ -1,0 +1,46 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Mean gap (\%) to NEH on the VRF instances. Best in bold; $\pm$: standard deviation over the 64 candidates.}
+\label{tab:neh_gap_vrf}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr}
+\toprule
+\textbf{VRF} & \multicolumn{8}{c}{\textbf{$m=20$}} \\
+\cmidrule(lr){2-9}
+$n$ & \textbf{100} & \textbf{200} & \textbf{300} & \textbf{400} & \textbf{500} & \textbf{600} & \textbf{700} & \textbf{800} \\
+\midrule
+Results from \cite{novy_good_2024_gnn} & -- & -- & -- & -- & -- & 9.10 & 9.50 & 8.20 \\
+\midrule
+${\rm PFSNET}_{\rm gen, \rm BN}$ & \makecell[r]{2.27\\[-2pt] {\scriptsize $\pm$ 1.22}} & \makecell[r]{3.47\\[-2pt] {\scriptsize $\pm$ 0.99}} & \makecell[r]{3.37\\[-2pt] {\scriptsize $\pm$ 0.82}} & \makecell[r]{2.95\\[-2pt] {\scriptsize $\pm$ 0.72}} & \makecell[r]{3.10\\[-2pt] {\scriptsize $\pm$ 0.71}} & \makecell[r]{2.83\\[-2pt] {\scriptsize $\pm$ 0.64}} & \makecell[r]{2.56\\[-2pt] {\scriptsize $\pm$ 0.58}} & \makecell[r]{2.26\\[-2pt] {\scriptsize $\pm$ 0.56}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm AT}$ & \makecell[r]{2.57\\[-2pt] {\scriptsize $\pm$ 1.18}} & \makecell[r]{3.93\\[-2pt] {\scriptsize $\pm$ 0.99}} & \makecell[r]{3.75\\[-2pt] {\scriptsize $\pm$ 0.83}} & \makecell[r]{3.60\\[-2pt] {\scriptsize $\pm$ 0.74}} & \makecell[r]{3.51\\[-2pt] {\scriptsize $\pm$ 0.70}} & \makecell[r]{3.37\\[-2pt] {\scriptsize $\pm$ 0.63}} & \makecell[r]{3.22\\[-2pt] {\scriptsize $\pm$ 0.60}} & \makecell[r]{2.93\\[-2pt] {\scriptsize $\pm$ 0.59}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm LN}$ & \makecell[r]{2.56\\[-2pt] {\scriptsize $\pm$ 1.17}} & \makecell[r]{3.45\\[-2pt] {\scriptsize $\pm$ 1.04}} & \makecell[r]{2.92\\[-2pt] {\scriptsize $\pm$ 0.82}} & \makecell[r]{2.73\\[-2pt] {\scriptsize $\pm$ 0.75}} & \makecell[r]{2.85\\[-2pt] {\scriptsize $\pm$ 0.70}} & \makecell[r]{2.61\\[-2pt] {\scriptsize $\pm$ 0.62}} & \makecell[r]{2.56\\[-2pt] {\scriptsize $\pm$ 0.56}} & \makecell[r]{2.20\\[-2pt] {\scriptsize $\pm$ 0.50}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm BN}$ & \makecell[r]{-0.68\\[-2pt] {\scriptsize $\pm$ 0.96}} & \makecell[r]{0.93\\[-2pt] {\scriptsize $\pm$ 0.74}} & \makecell[r]{1.36\\[-2pt] {\scriptsize $\pm$ 0.58}} & \makecell[r]{1.65\\[-2pt] {\scriptsize $\pm$ 0.51}} & \makecell[r]{1.85\\[-2pt] {\scriptsize $\pm$ 0.50}} & \makecell[r]{2.12\\[-2pt] {\scriptsize $\pm$ 0.47}} & \makecell[r]{2.24\\[-2pt] {\scriptsize $\pm$ 0.41}} & \makecell[r]{1.99\\[-2pt] {\scriptsize $\pm$ 0.42}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm AT}$ & \makecell[r]{\textbf{-0.86}\\[-2pt] {\scriptsize $\pm$ 0.92}} & \makecell[r]{\textbf{0.49}\\[-2pt] {\scriptsize $\pm$ 0.75}} & \makecell[r]{\textbf{0.96}\\[-2pt] {\scriptsize $\pm$ 0.61}} & \makecell[r]{\textbf{1.26}\\[-2pt] {\scriptsize $\pm$ 0.53}} & \makecell[r]{\textbf{1.63}\\[-2pt] {\scriptsize $\pm$ 0.42}} & \makecell[r]{\textbf{1.80}\\[-2pt] {\scriptsize $\pm$ 0.44}} & \makecell[r]{\textbf{2.15}\\[-2pt] {\scriptsize $\pm$ 0.42}} & \makecell[r]{\textbf{1.92}\\[-2pt] {\scriptsize $\pm$ 0.38}} \\[2pt]
+${\rm PFSNET}_{m=20, \rm LN}$ & \makecell[r]{-0.36\\[-2pt] {\scriptsize $\pm$ 0.97}} & \makecell[r]{1.19\\[-2pt] {\scriptsize $\pm$ 0.84}} & \makecell[r]{1.70\\[-2pt] {\scriptsize $\pm$ 0.70}} & \makecell[r]{2.11\\[-2pt] {\scriptsize $\pm$ 0.63}} & \makecell[r]{2.38\\[-2pt] {\scriptsize $\pm$ 0.55}} & \makecell[r]{2.97\\[-2pt] {\scriptsize $\pm$ 0.52}} & \makecell[r]{3.17\\[-2pt] {\scriptsize $\pm$ 0.49}} & \makecell[r]{3.47\\[-2pt] {\scriptsize $\pm$ 0.48}} \\[2pt]
+\bottomrule
+\end{tabular*}
+\par\vspace{1em}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr}
+\toprule
+\textbf{VRF} & \multicolumn{8}{c}{\textbf{$m=40$}} \\
+\cmidrule(lr){2-9}
+$n$ & \textbf{100} & \textbf{200} & \textbf{300} & \textbf{400} & \textbf{500} & \textbf{600} & \textbf{700} & \textbf{800} \\
+\midrule
+${\rm PFSNET}_{\rm gen, \rm BN}$ & \makecell[r]{11.53\\[-2pt] {\scriptsize $\pm$ 1.59}} & \makecell[r]{12.03\\[-2pt] {\scriptsize $\pm$ 1.32}} & \makecell[r]{11.56\\[-2pt] {\scriptsize $\pm$ 1.10}} & \makecell[r]{11.06\\[-2pt] {\scriptsize $\pm$ 0.97}} & \makecell[r]{10.97\\[-2pt] {\scriptsize $\pm$ 0.86}} & \makecell[r]{11.22\\[-2pt] {\scriptsize $\pm$ 0.83}} & \makecell[r]{10.67\\[-2pt] {\scriptsize $\pm$ 0.76}} & \makecell[r]{9.85\\[-2pt] {\scriptsize $\pm$ 0.71}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm AT}$ & \makecell[r]{\textbf{7.08}\\[-2pt] {\scriptsize $\pm$ 1.25}} & \makecell[r]{\textbf{8.17}\\[-2pt] {\scriptsize $\pm$ 1.17}} & \makecell[r]{\textbf{7.75}\\[-2pt] {\scriptsize $\pm$ 0.97}} & \makecell[r]{\textbf{7.41}\\[-2pt] {\scriptsize $\pm$ 0.91}} & \makecell[r]{\textbf{7.15}\\[-2pt] {\scriptsize $\pm$ 0.80}} & \makecell[r]{\textbf{7.48}\\[-2pt] {\scriptsize $\pm$ 0.76}} & \makecell[r]{\textbf{7.19}\\[-2pt] {\scriptsize $\pm$ 0.75}} & \makecell[r]{\textbf{7.14}\\[-2pt] {\scriptsize $\pm$ 0.70}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm LN}$ & \makecell[r]{10.62\\[-2pt] {\scriptsize $\pm$ 1.29}} & \makecell[r]{11.56\\[-2pt] {\scriptsize $\pm$ 1.05}} & \makecell[r]{11.66\\[-2pt] {\scriptsize $\pm$ 1.01}} & \makecell[r]{11.58\\[-2pt] {\scriptsize $\pm$ 0.86}} & \makecell[r]{11.74\\[-2pt] {\scriptsize $\pm$ 0.81}} & \makecell[r]{12.49\\[-2pt] {\scriptsize $\pm$ 0.77}} & \makecell[r]{11.86\\[-2pt] {\scriptsize $\pm$ 0.75}} & \makecell[r]{11.55\\[-2pt] {\scriptsize $\pm$ 0.71}} \\[2pt]
+\bottomrule
+\end{tabular*}
+\par\vspace{1em}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr}
+\toprule
+\textbf{VRF} & \multicolumn{8}{c}{\textbf{$m=60$}} \\
+\cmidrule(lr){2-9}
+$n$ & \textbf{100} & \textbf{200} & \textbf{300} & \textbf{400} & \textbf{500} & \textbf{600} & \textbf{700} & \textbf{800} \\
+\midrule
+${\rm PFSNET}_{\rm gen, \rm BN}$ & \makecell[r]{10.22\\[-2pt] {\scriptsize $\pm$ 1.38}} & \makecell[r]{10.99\\[-2pt] {\scriptsize $\pm$ 1.14}} & \makecell[r]{10.92\\[-2pt] {\scriptsize $\pm$ 1.03}} & \makecell[r]{10.66\\[-2pt] {\scriptsize $\pm$ 0.95}} & \makecell[r]{10.76\\[-2pt] {\scriptsize $\pm$ 0.83}} & \makecell[r]{10.15\\[-2pt] {\scriptsize $\pm$ 0.81}} & \makecell[r]{10.23\\[-2pt] {\scriptsize $\pm$ 0.75}} & \makecell[r]{9.50\\[-2pt] {\scriptsize $\pm$ 0.69}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm AT}$ & \makecell[r]{\textbf{8.81}\\[-2pt] {\scriptsize $\pm$ 1.09}} & \makecell[r]{\textbf{8.92}\\[-2pt] {\scriptsize $\pm$ 1.01}} & \makecell[r]{\textbf{8.97}\\[-2pt] {\scriptsize $\pm$ 0.92}} & \makecell[r]{\textbf{9.14}\\[-2pt] {\scriptsize $\pm$ 0.85}} & \makecell[r]{\textbf{8.96}\\[-2pt] {\scriptsize $\pm$ 0.85}} & \makecell[r]{\textbf{8.84}\\[-2pt] {\scriptsize $\pm$ 0.77}} & \makecell[r]{\textbf{9.09}\\[-2pt] {\scriptsize $\pm$ 0.68}} & \makecell[r]{\textbf{8.82}\\[-2pt] {\scriptsize $\pm$ 0.67}} \\[2pt]
+${\rm PFSNET}_{\rm gen, \rm LN}$ & \makecell[r]{11.64\\[-2pt] {\scriptsize $\pm$ 1.40}} & \makecell[r]{12.65\\[-2pt] {\scriptsize $\pm$ 1.12}} & \makecell[r]{12.87\\[-2pt] {\scriptsize $\pm$ 1.02}} & \makecell[r]{13.16\\[-2pt] {\scriptsize $\pm$ 0.97}} & \makecell[r]{12.83\\[-2pt] {\scriptsize $\pm$ 0.92}} & \makecell[r]{12.87\\[-2pt] {\scriptsize $\pm$ 0.83}} & \makecell[r]{12.68\\[-2pt] {\scriptsize $\pm$ 0.79}} & \makecell[r]{12.39\\[-2pt] {\scriptsize $\pm$ 0.74}} \\[2pt]
+\bottomrule
+\end{tabular*}
+\end{table}
